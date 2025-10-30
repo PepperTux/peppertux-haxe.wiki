@@ -1,4 +1,4 @@
-# Milestone 1 Design Document (Why do I make it sound so serious?)
+# Milestone 1 Design Document
 ## Main Things
 - It should look and feel similar to SuperTux Milestone 1.
 - There should be 27 levels for the main world, Icy island.
