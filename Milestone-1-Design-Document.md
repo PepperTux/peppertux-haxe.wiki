@@ -1,0 +1,32 @@
+# Milestone 1 Design Document (Why do I make it sound so serious?)
+## Main Things
+- It should look and feel similar to SuperTux Milestone 1.
+- There should be 27 levels for the main world, Icy island.
+- There should be a worldmap (Added, thanks to AnatolyStev)
+
+## Actions
+Tux should be able to...
+- Run
+- Jump
+- Duck
+- Have an animation where he looks to the left when going to the right if the player presses left while going to the right. This should also work for the opposite.
+
+## Levels
+There should be 27 levels for the main world, Icy Island. A plan is in assets/data of the game, however, levels that don't have a specific theme or use another level's theme can be replaced with a new level if one is made.
+
+## Objects
+There should be enemies, bonus blocks, brick blocks and distros. Worldmap objects should include a rock, two different level dots and Tux. Tux is also part of the list of level objects, but that one is in the creatures tileset.
+
+## Animated Tiles
+Right now, animated tiles are added by being in object layers. I see no other way to do this.
+
+## Tiles
+There should be every tile (except Waterfall tiles) from Milestone 1. There are also some extra tiles, like larger block tiles (the one that looks like chocolate) and tree tiles. These should only be used for bonus levels.
+
+## Worldmap
+The worldmap, which has been added by AnatolyStev, should be similar to RPGs, where there's free movement, however, you need to beat all levels in a section to get to a "hard level" and you need to beat that hard level to get to a new section.
+
+TODO: Are afterHardLevel rocks even needed? I'm pretty sure the rocks could all be the same just with different sections since hard levels are already placed in a different section than normal levels.
+
+## No Slope Tiles
+Unfortunately, due to the way HaxeFlixel works, adding slope tiles would likely be difficult and not worth it due to the quite terrible slope physics shown in the FlxTilemapExt demo. (player goes too fast when on slopes) Milestone 1 of SuperTux didn't have slopes either.
