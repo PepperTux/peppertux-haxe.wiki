@@ -59,6 +59,12 @@ These should be added for bonus levels. Icy Island wouldn't use any.
 To make levels more interesting, these should be added. Scripting obviously cannot be done for now but these are similar to scripts.
 
 # New Enemies
+## Smartball / Mrs Snowball
+Should act exactly like how she does in SuperTux
+
+## Smartblock / Mrs Iceblock
+Should act exactly like how she does in SuperTux
+
 ## Snowman
 Should act exactly like how he does in SuperTux
 
