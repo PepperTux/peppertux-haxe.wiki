@@ -17,6 +17,9 @@ There should be 27 levels for the main world, Icy Island. A plan is in assets/da
 ## Objects
 There should be enemies, bonus blocks, brick blocks and distros. Worldmap objects should include a rock, two different level dots and Tux. Tux is also part of the list of level objects, but that one is in the creatures tileset.
 
+## Enemies
+There should be every enemy from SuperTux Milestone 1.
+
 ## Animated Tiles
 Right now, animated tiles are added by being in object layers. I see no other way to do this.
 
