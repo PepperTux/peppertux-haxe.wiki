@@ -5,17 +5,20 @@
 - Add "Christmas World" (If Milestone 1 is released near or on christmas, could wait until Milestone 2 or a future Milestone)
 
 # Story
-- Add Intro
-- Add Outro
+- Add Intro (Not high priority)
+- Add Outro (Not high priority)
 
 # Objects
 - Add Stalactite (being worked on)
 - Add unisolid collision (for bonus levels, not high priority)
 - Make coin from bonus block not delay its sound
+- Add killing enemies when they're on a bonus / brick block and the block is hit
 
 # Enemies
 - Remove Smartball (for now)
 - Remove Smartblock (for now)
+- Fix Mr Bomb and other smart enemies not moving onto blocks
+- Make Nolok sprite for intro and outro (Not high priority)
 
 # Tiles
 - Add Waterfall Tiles (this will likely take a while, it's not a high priority thing)
@@ -31,3 +34,12 @@
 - Remove Forest 2 (Won't be used, Milestone 3 will replace this with new Rabbit Holes anyways)
 - Remove Ghost Forest 2 (Won't be used for now, Milestone 3 will add this later)
 - Remove VOC songs (Won't be used)
+
+# New Features
+- Add Polymod (Not high priority)
+- Add Hscript (Not high priority)
+- Add Character Editor (Not high priority)
+- Use Zerolib-flixel for things like Bitmap Fonts and Game Saves (Not high priority)
+
+# HUD
+- Add new font (Not high priority)
