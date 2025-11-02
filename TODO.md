@@ -18,7 +18,7 @@
 - Remove Smartball (for now)
 - Remove Smartblock (for now)
 - Fix Mr Bomb and other smart enemies not moving onto blocks
-- Make Nolok sprite for intro and outro (Not high priority)
+- Make Nolok sprite for intro and outro (being worked on, check media repository)
 
 # Tiles
 - Add Waterfall Tiles (this will likely take a while, it's not a high priority thing)
