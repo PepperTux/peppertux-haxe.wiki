@@ -19,8 +19,8 @@
 
 # Tiles
 - Add Waterfall Tiles (this will likely take a while, it's not a high priority thing)
-- Add tiles for the background that move slower (for bonus levels, not high priority)
-- Add background for the front that moves quickly (for bonus levels, not high priority)
+- Add tiles for the background that move slower (for bonus levels, not high priority) (could be delayed until Milestone 2)
+- Add background for the front that moves quickly (for bonus levels, not high priority) (could be delayed until Milestone 2)
 
 # Tux
 - Add ducking (being worked on)
