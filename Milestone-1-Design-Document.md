@@ -20,6 +20,11 @@ There should be enemies, bonus blocks, brick blocks and distros. Worldmap object
 ## Enemies
 There should be every enemy from SuperTux Milestone 1.
 
+## Bosses
+There should be no bosses yet, but here's a Nolok. He'll be a boss later, but not for Icy Island. Instead, he'll be a boss for World 4, Snow Mountain. Notice how I said "a boss" and not "the boss". That's intentional. There won't be minibosses for other worlds, just Snow Mountain. But that's enough about World 4, it's not even being added in Milestone 1!
+
+<img width="70" height="126" alt="nolok" src="https://github.com/user-attachments/assets/7df1ac96-1fac-4323-b104-3d4074073293" />
+
 ## Animated Tiles
 Right now, animated tiles are added by being in object layers. I see no other way to do this.
 
@@ -27,7 +32,7 @@ Right now, animated tiles are added by being in object layers. I see no other wa
 There should be every tile (except Waterfall tiles) from Milestone 1. There are also some extra tiles, like larger block tiles (the one that looks like chocolate) and tree tiles. These should only be used for bonus levels.
 
 ## Worldmap
-The worldmap, which has been added by AnatolyStev, should be similar to RPGs, where there's free movement, however, you need to beat all levels in a section to get to a "hard level" and you need to beat that hard level to get to a new section.
+The worldmap, which has been added by AnatolyStev, should be similar to RPGs, where there's free movement, however, you need to beat all levels in a section to get to a "hard level" and you need to beat the hard level to get to a new section.
 
 TODO: Are afterHardLevel rocks even needed? I'm pretty sure the rocks could all be the same just with different sections since hard levels are already placed in a different section than normal levels.
 
