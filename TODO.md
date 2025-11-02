@@ -25,3 +25,9 @@
 # Tux
 - Add ducking (being worked on)
 - Add an animation for when the player wants to go left or right a bit too quickly when going the other direction (skidding)
+
+# Music
+- Remove Forest (Won't be used, Milestone 3 will replace this with new Forest Dance anyways)
+- Remove Forest 2 (Won't be used, Milestone 3 will replace this with new Rabbit Holes anyways)
+- Remove Ghost Forest 2 (Won't be used for now, Milestone 3 will add this later)
+- Remove VOC songs (Won't be used)
