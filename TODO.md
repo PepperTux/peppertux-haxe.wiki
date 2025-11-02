@@ -5,7 +5,9 @@
 - Add "Christmas World" (If Milestone 1 is released near or on christmas, could wait until Milestone 2 or a future Milestone)
 
 # Story
+- Add Intro Image (being worked on)
 - Add Intro (Not high priority)
+- Add Outro Image (Not high priority)
 - Add Outro (Not high priority)
 
 # Objects
