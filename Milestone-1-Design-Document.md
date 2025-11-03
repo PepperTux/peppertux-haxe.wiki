@@ -6,10 +6,11 @@
 
 ## Actions
 Tux should be able to...
+- Walk
 - Run
 - Jump
 - Duck
-- Have an animation where he looks to the left when going to the right if the player presses left while going to the right. This should also work for the opposite.
+- Have an animation where he looks to the left when going to the right if the player presses left while going to the right. This should also work for the opposite direction.
 
 ## Levels
 There should be 27 levels for the main world, Icy Island. A plan is in assets/data of the game, however, levels that don't have a specific theme or use another level's theme can be replaced with a new level if one is made.
@@ -41,3 +42,12 @@ TODO: Are afterHardLevel rocks even needed? I'm pretty sure the rocks could all 
 
 ## No Slope Tiles
 Unfortunately, due to the way HaxeFlixel works, adding slope tiles would likely be difficult and not worth it due to the quite terrible slope physics shown in the FlxTilemapExt demo. (player goes too fast when on slopes) Milestone 1 of SuperTux didn't have slopes either.
+
+## Images from the SuperTux Media Repository that could be used as inspiration
+All images here are made by Grumbel and made for SuperTux unless said otherwise.
+
+![graphictest2](https://github.com/user-attachments/assets/a3b3e5db-4b20-475d-819b-f1ca17195a9b)
+
+<img width="1200" height="900" alt="supertux-olpc" src="https://github.com/user-attachments/assets/7aa51066-6728-437a-a815-e718325e652b" />
+
+<img width="640" height="480" alt="startscreen" src="https://github.com/user-attachments/assets/e20a5500-8c25-494f-988e-1e000b8549a3" />
