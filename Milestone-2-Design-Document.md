@@ -102,3 +102,16 @@ Should be added for Icy Island's cave levels, including Crystalline Cavern.
 * Icicle Decorations
 * New Snow Cave
 * New Pipes
+
+# New and Updated Music
+- [ ] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
+- [ ] Salcon (Milestone 2) (Made by ???, made for SuperTux, not added yet) (Not sure who made this yet, but I'll look through the SuperTux commits to find out who made this)
+- [ ] Cold Day (Not made yet) (Will not replace Chipdisko)
+- [ ] Cold Day 2 (Not made yet) (Entirely different than Cold Day)
+- [ ] Freezing Night (Not made yet)
+- [ ] Airship Song (Orchestral Remix) (Made by Bart and remaxim, made for OpenGameArt, not added yet)
+- [ ] The Cave (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
+- [ ] Arctic Darkness (Not made yet) (For cave levels, will not replace The Cave)
+- [ ] The Fortress (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
+- [ ] Boss Attack (Made by Wansti, made for SuperTux, not added yet)
+- [ ] Crystal Cave + Mysterious Ambience (Made by cynicmusic and congusbongus, made for OpenGameArt and Pixelsphere, not added yet)
