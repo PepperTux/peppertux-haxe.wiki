@@ -34,9 +34,6 @@ There should be ice tiles, similar to SuperTux but instead of just being ice on 
 ## Deep Snow Tiles
 There should be Deep Snow Tiles, similar to what was planned for SuperTux in it's Milestone 2 Design Document. It should slow down the player and cause Tux to sink into the ground, being more of something that's annoying rather than dangerous.
 
-## Checkpoints
-Something that will likely actually be added to Milestone 1 in later versions of it will be checkpoints, however, if not, they'll definitely be added to Milestone 2.
-
 ## Flying Platforms
 Flying Platforms (Ice) should be added, posssibly with paths?
 
