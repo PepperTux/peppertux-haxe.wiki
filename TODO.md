@@ -15,6 +15,7 @@
 - Add unisolid collision (for bonus levels, not high priority)
 - Make coin from bonus block not delay its sound
 - Add killing enemies when they're on a bonus / brick block and the block is hit
+- Add checkpoints (Not high priority)
 
 # Enemies
 - Remove Smartball (for now)
