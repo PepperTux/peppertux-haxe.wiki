@@ -25,7 +25,7 @@ Checkpoints should be added, but they'll be invisible.
 There should be every enemy from SuperTux Milestone 1.
 
 ## Bosses
-There should be no bosses yet, but here's a Nolok. He'll be a boss later, but not for Icy Island. Instead, he'll be a boss for World 4, Snow Mountain. Notice how I said "a boss" and not "the boss". That's intentional. There won't be minibosses for other worlds, just Snow Mountain. But that's enough about World 4, it's not even being added in Milestone 1!
+There should be no bosses yet, but here's a Nolok. He'll be a boss later, but not for Icy Island.
 
 <img width="70" height="126" alt="nolok" src="https://github.com/user-attachments/assets/7df1ac96-1fac-4323-b104-3d4074073293" />
 
