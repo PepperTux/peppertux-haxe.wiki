@@ -25,6 +25,9 @@ There should be no bosses yet, but here's a Nolok. He'll be a boss later, but no
 
 <img width="70" height="126" alt="nolok" src="https://github.com/user-attachments/assets/7df1ac96-1fac-4323-b104-3d4074073293" />
 
+![ezgif com-animated-gif-maker](https://github.com/user-attachments/assets/56fc32bc-29f3-4de1-9702-b18126378b81)
+
+
 ## Animated Tiles
 Right now, animated tiles are added by being in object layers. I see no other way to do this.
 
