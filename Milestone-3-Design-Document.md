@@ -22,7 +22,7 @@ There should be enemies for the Forest World in SuperTux, obviously, so that inc
 - Mole
 - Angry Stone (Will now work exactly like Icecrusher / Krush / Krosh)
 - Little Tree (Works similar to the Totem, but if there's leaves, Tux just bounces instead of killing it. There's always leaves if there's 2 or more Little Trees)
-- Leafman (Spiky replacement, Igel replacement too because Igel bad)
+- Leafman (Spiky replacement, Igel replacement too because Igel is bad)
 - Stony (Crystallo replacement)
 - Oak (Falls when Tux is near like a stalactite)
 
@@ -33,9 +33,6 @@ There should be almost every enemy that was intended for the Ghost Forest or the
 - Skullyhop
 - Spidermite
 - Ghost and Big Ghost (The SuperTux concepts that look like Boos from Mario)
-- Colory (Different Colorys do different things) (May be moved to Milestone 5 / Snow Mountain?)
-- Livefire (May be moved to Milestone 4 / Tropical Island? I have something planned for that (Volcano Level))
-- Dopefish / Chasing Fish (May be moved to Milestone 4 / Tropical Island?)
 
 # New Enemies (Castle-Only)
 Not many enemies, just one.
