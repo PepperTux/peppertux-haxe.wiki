@@ -28,6 +28,13 @@ There should be no bosses yet, but here's a Nolok. He'll be a boss later, but no
 
 ![ezgif com-animated-gif-maker](https://github.com/user-attachments/assets/56fc32bc-29f3-4de1-9702-b18126378b81)
 
+## Music
+- [ ] SuperTux Theme (Milestone 1) (Made by Wansti, made for SuperTux, not added yet)
+- [x] Salcon (Mod) (Made by Mystical, made for modarchive?)
+- [x] Mortimer's Chipdisko (Made by Mortimer Twang, made for modarchive?)
+- [x] The Cave (Milestone 1) (Made by Wansti, made for SuperTux)
+- [x] The Fortress (Milestone 1) (Made by Wansti, made for SuperTux)
+- [x] Fortress 2 (Unused Milestone 1 Song) (Made by Wansti, made for SuperTux)
 
 ## Animated Tiles
 Right now, animated tiles are added by being in object layers. I see no other way to do this.
