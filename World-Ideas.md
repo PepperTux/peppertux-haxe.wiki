@@ -50,6 +50,7 @@
 
 ### Tiles
 - Sand (including unisolid)
+- Cactus
 - Palm Tree
 - Sandstone
 - Pyramid
