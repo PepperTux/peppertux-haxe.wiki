@@ -1,1 +1,1 @@
-Welcome to the wiki for the pepperTux game! Here you can explore and find different things to do with development.
+Welcome to the wiki for the PepperTux game! Here you can explore and find different things to do with development.
