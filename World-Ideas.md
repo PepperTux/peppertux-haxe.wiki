@@ -31,6 +31,14 @@
 - Jungle Tree
 - Temple
 
+### Level Themes
+- Beach
+- Underwater Beach
+- Jungle
+- Jungle Treetop
+- Jungle Cave
+- Temple
+
 ## Desert Island
 ### Enemies
 - Pharoahball
@@ -53,4 +61,11 @@
 - Cactus
 - Palm Tree
 - Sandstone
+- Pyramid
+
+### Level Themes
+- Desert
+- Desert Cave
+- Desert Oasis
+- Desert Sky
 - Pyramid
