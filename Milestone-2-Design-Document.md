@@ -38,19 +38,10 @@ There should be Deep Snow Tiles, similar to what was planned for SuperTux in it'
 Flying Platforms (Ice) should be added, posssibly with paths?
 
 ## Icefloes
-These should be added and they should float on water (although they would be able to fly in the air, that wouldn't be used in main levels) and they should sink because of the weight of Tux and the enemies.
+These should be added and they should float on water (although they would be able to fly in the air, that wouldn't be used in main levels)
 
 ## Cannons / Dispensers
 These should be added for the Kamikaze Snowball enemy.
-
-## Trampolines
-These should be added for bonus levels. Icy Island wouldn't use any.
-
-## Rocks
-These should be added for bonus levels. Icy Island wouldn't use any.
-
-## Doors
-These should be added for bonus levels. Icy Island wouldn't use any.
 
 ## Already-Made scripting stuff
 To make levels more interesting, these should be added. Scripting obviously cannot be done for now but these are similar to scripts.
@@ -88,6 +79,9 @@ Should be added for underwater levels and bonus levels. Since Icy Island is plan
 
 ## Icecrusher / Krush / Krosh
 Should be added for Icy Island's cave levels, including Crystalline Cavern.
+
+## Ice Flame
+Reskin of Flame.
 
 # New Tiles
 * Ice Spikes
