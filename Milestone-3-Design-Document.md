@@ -1,7 +1,15 @@
-# Question You Might Have
-Question: Will this contain the Forest World?
+# Questions You Might Have
+Question 1: Will this contain the Forest World?
 
-Answer: Yes, it will.
+Answer 1: Yes, it will.
+
+Question 2: Is this design document final?
+
+Answer 2: No, it isn't.
+
+Question 3: Should this start being worked on now?
+
+Answer 3: No, not even Milestone 1 is finished yet. This should only be worked on after Milestone 2.
 
 # Overview
 The goal of Milestone 3 is to add another island to PepperTux, this one being the Forest Island. It’s not named Rooted Forest due to this being based on an older version of the Forest World from SuperTux.
@@ -39,6 +47,12 @@ Not many enemies, just one.
 - Dart Trap
 
 # New Objects
+## Rocks
+Would work the same way as they do in SuperTux.
+
+## Trampolines
+Would work the same way as they do in SuperTux.
+
 ## Wood Pipe
 Would be enterable, would bring Tux to a different level file.
 
@@ -46,10 +60,10 @@ Would be enterable, would bring Tux to a different level file.
 Would be enterable, would bring Tux to a different level file.
 
 ## Castle Door
-May be moved to Milestone 5 / Snow Mountain? Would be an image
+Would be an image
 
 ## Nolok Keys
-May be moved to Milestone 5 / Snow Mountain? Will allow Tux to get to the Castle Door
+Would unlock gates that need to be unlocked so Tux can get to the Ghost Forest.
 
 ## Checkpoint
 May be moved to Milestone 2 / Icy Island Part 2? While checkpoints are planned to be added in Milestone 1 now, it's planned for there to be different types (two added for the forest world) that are visible.
