@@ -27,8 +27,10 @@
 # Tiles
 - Add Waterfall Tiles (not high priority)
 - Add tiles for the background that move slower (for bonus levels, not high priority) (could be delayed until Milestone 2)
-- Add background for the front that moves quickly (for bonus levels, not high priority) (could be delayed until Milestone 2)
 - Merge normalTiles and worldmapTiles together in one file (normalTiles) (not high priority) (could be delayed until Milestone 2)
+
+# Backgrounds
+- Add background for the front that moves quickly (for bonus levels, not high priority) (could be delayed until Milestone 2)
 
 # Tux
 - Add ducking (being worked on)
