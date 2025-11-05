@@ -42,6 +42,7 @@
 - Remove Forest 2 (Won't be used, Milestone 3 will replace this with new Rabbit Holes anyways)
 - Remove Ghost Forest 2 (Won't be used for now, Milestone 3 will add this later)
 - Remove VOC songs (Won't be used)
+- Remove Fortress 3 (Won't be used)
 
 # New Features
 - Add Polymod (Not high priority)
