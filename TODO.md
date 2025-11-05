@@ -24,9 +24,10 @@
 - Make Nolok sprite for intro (being worked on, check media repository)
 
 # Tiles
-- Add Waterfall Tiles (this will likely take a while, it's not a high priority thing)
+- Add Waterfall Tiles (not high priority)
 - Add tiles for the background that move slower (for bonus levels, not high priority) (could be delayed until Milestone 2)
 - Add background for the front that moves quickly (for bonus levels, not high priority) (could be delayed until Milestone 2)
+- Merge normalTiles and worldmapTiles together in one file (normalTiles) (not high priority) (could be delayed until Milestone 2)
 
 # Tux
 - Add ducking (being worked on)
@@ -41,7 +42,7 @@
 # New Features
 - Add Polymod (Not high priority)
 - Add Hscript (Not high priority)
-- Add Character Editor (Not high priority)
+- Add Character Editor (Not high priority) (Being able to pick an enemy and choose your own sprite for it, maybe also changing a few variables)
 - Use Zerolib-flixel for things like Bitmap Fonts and Game Saves (Not high priority)
 
 # HUD
