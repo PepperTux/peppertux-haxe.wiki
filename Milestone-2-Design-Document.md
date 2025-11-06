@@ -102,7 +102,7 @@ Reskin of Flame.
 - [ ] Freezing Night (Not made yet)
 - [ ] Airship Song (Orchestral Remix) (Made by Bart and remaxim, made for OpenGameArt, not added yet)
 - [ ] The Cave (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
-- [ ] Arctic Darkness (Not made yet) (For cave levels, will not replace The Cave)
+- [ ] Arctic Darkness (Made by AnatolyStev, made for PepperTux, not added yet) (For cave levels, will not replace The Cave)
 - [ ] The Fortress (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
 - [ ] Boss Attack (Made by Wansti, made for SuperTux, not added yet)
 - [ ] Crystal Cave + Mysterious Ambience (Made by cynicmusic and congusbongus, made for OpenGameArt and Pixelsphere, not added yet)
