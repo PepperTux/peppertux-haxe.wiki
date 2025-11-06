@@ -1,7 +1,6 @@
 # Levels
 - Finish Icy Island levels (Being worked on)
 - Add "Extra Island" (For Icy Island bonus levels) (Not high priority)
-- Add "Waiting Island" (For levels that could be added in a future milestone but needs to wait for that milestone) (Not high priority, may never happen)
 - Add "Christmas World" (If Milestone 1 is released near or on christmas, could wait until Milestone 2 or Milestone 3)
 
 # Story
