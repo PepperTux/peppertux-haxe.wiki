@@ -20,6 +20,7 @@
 - Totem Spiky
 - Ant
 - Big Spider
+- Leafman
 
 ### Boss
 - Master Totem
