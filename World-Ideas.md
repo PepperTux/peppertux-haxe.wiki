@@ -1,4 +1,4 @@
-**After Milestone 3, it's likely that there will be a fourth milestone to add a new world. These are ideas for World 3.**
+**After Milestone 2, it's likely that there will be a third milestone to add a new world. These are ideas for World 3.**
 
 # Ideas
 ## Tropical Island
