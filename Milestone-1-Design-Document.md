@@ -1,7 +1,7 @@
 # Questions you might have
 Question 1: Isn't this Milestone 2?
 
-Answer 1: This was originally Milestone 2, but now all it's things are being added to Milestone 1, including remade levels, and more!
+Answer 1: This was originally Milestone 2, but now all it's things are being added to Milestone 1, including improved levels, and more!
 
 Question 2: Is this gonna include the Forest World?
 
@@ -10,7 +10,7 @@ Answer 2: No. That's for Milestone 2.
 #
 
 # Levels
-Levels that are currently in the repository need to be remade due to bugs that happened when I tried merging the tiles and the worldmap tiles in the same file.
+Levels that are currently in the repository need to be fixed and improved due to bugs that happened when I tried merging the tiles and the worldmap tiles in the same file. Welcome To PepperTux is being remade to be more easier for those who haven't even played SuperTux before.
 
 # Objects
 There should be every object from SuperTux Milestone 1 and the ones below.
@@ -61,25 +61,25 @@ Should act exactly like how he does in SuperTux
 Should act exactly like how it does in SuperTux
 
 ## Blue Mr Bomb
-Should replace Old Mr Bomb in aleady-made Icy Island levels, should act exactly like how it does in SuperTux. Old Bomb will be kept in the game for Milestone 5 and Bonus Levels
+Should replace Old Mr Bomb in aleady-made Icy Island levels, should act exactly like how it does in SuperTux. Old Bomb will be kept in the game for Milestone 2's Ghost Forest, but should be "deprecated" for now.
 
 ## Snow Jumpy
-Should replace Old / Metal Jumpy in already-made Icy Island levels, should act exactly like Metal Jumpy. Metal Jumpy will be kept in the game for Milestone 5 and Bonus Levels.
+Should replace Old / Metal Jumpy in already-made Icy Island levels, should act exactly like Metal Jumpy. Metal Jumpy will be kept in the game for Milestone 2's Forest Castle, but should be "deprecated" for now.
 
 ## Haywire
 Not exactly sure how this would be added.
 
 ## Crystallo
-Should be added to cave levels in Icy Island including Crystalline Cavern. Maybe also could be added to Snow Fortress?
+Should be added to cave levels in Icy Island including Crystalline Cavern. Maybe also could be added to the planned "Snow Fortress" level?
 
 ## Jumping Fish
-Should probably be added in a later version of Milestone 1 instead, but could be added for bonus levels.
+Should probably be added in Milestone 2 instead, but could be added for bonus levels.
 
 ## Swimming Fish
-Should be added for underwater levels and bonus levels. Since Icy Island is planned to have an underwater level, this would fit in Icy Island, and also likely the Crystalline Cavern level if there'll be an underwater section?
+Should be added for underwater levels and bonus levels.
 
 ## Icecrusher / Krush / Krosh
-Should be added for Icy Island's cave levels, including Crystalline Cavern.
+Should be added for cave levels, including Crystalline Cavern.
 
 ## Ice Flame
 Reskin of Flame.
