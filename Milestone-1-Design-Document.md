@@ -101,7 +101,7 @@ Reskin of Flame.
 - [ ] Salcon (Milestone 2) (Made by ???, made for SuperTux, not added yet) (Not sure who made this yet, but I'll look through the SuperTux commits to find out who made this)
 - [ ] Cold Day (Not made yet) (Will not replace Chipdisko)
 - [ ] Cold Day 2 (Not made yet) (Entirely different than Cold Day)
-- [ ] Freezing Night (Not made yet)
+- [ ] Freezing Night (Made by Vaesea, made for PepperTux, not added yet)
 - [ ] Airship Song (Orchestral Remix) (Made by Bart and remaxim, made for OpenGameArt, not added yet)
 - [ ] The Cave (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
 - [ ] Arctic Darkness (Made by AnatolyStev, made for PepperTux, not added yet) (For cave levels, will not replace The Cave)
