@@ -1,21 +1,20 @@
 # Questions you might have
-Question 1: Why is Milestone 2 even needed? Couldn't it just be added to Milestone 1?
+Question 1: Isn't this Milestone 2?
 
-Answer 1: I want to make Milestone 1 very similar to SuperTux Milestone 1, just to give an introduction to what the game is. Then Milestone 2 could be a thing just to improve the game to be at least similar to SuperTux 0.3.5?
+Answer 1: This was originally Milestone 2, but now all it's things are being added to Milestone 1, including remade levels, and more!
 
 Question 2: Is this gonna include the Forest World?
 
-Answer 2: No. That's for Milestone 3, just like how it was meant to be in SuperTux's Milestones.
+Answer 2: No. That's for Milestone 2.
 
-# New Actions
-Backflipping, when holding the duck button and then pressing the jump button
-
-Ground Pounding / Butt Jumping, when holding the duck button in the air.
+#
 
 # Levels
-Levels that aren't good should be improved and all levels should be updated to use the new features. There should be 2 new levels, Crystalline Cavern and "Oh Snow" (The Yeti Boss)
+Levels that are currently in the repository need to be remade due to bugs that happened when I tried merging the tiles and the worldmap tiles in the same file.
 
 # Objects
+There should be every object from SuperTux Milestone 1 and the ones below.
+
 ## Billboards
 Billboards should be added to tell the player what to do in Welcome To PepperTux.
 
@@ -46,7 +45,9 @@ These should be added for the Kamikaze Snowball enemy.
 ## Already-Made scripting stuff
 To make levels more interesting, these should be added. Scripting obviously cannot be done for now but these are similar to scripts.
 
-# New Enemies
+# Enemies
+There should be every enemy from SuperTux Milestone 1 and the ones below.
+
 ## Smartball / Mrs Snowball
 Should act exactly like how she does in SuperTux
 
@@ -60,10 +61,10 @@ Should act exactly like how he does in SuperTux
 Should act exactly like how it does in SuperTux
 
 ## Blue Mr Bomb
-Should replace Old Mr Bomb in Icy Island levels, should act exactly like how it does in SuperTux. Old Bomb will be kept in the game for Milestone 5 and Bonus Levels
+Should replace Old Mr Bomb in aleady-made Icy Island levels, should act exactly like how it does in SuperTux. Old Bomb will be kept in the game for Milestone 5 and Bonus Levels
 
 ## Snow Jumpy
-Should replace Old / Metal Jumpy in Icy Island levels, should act exactly like Metal Jumpy. Metal Jumpy will be kept in the game for Milestone 5 and Bonus Levels.
+Should replace Old / Metal Jumpy in already-made Icy Island levels, should act exactly like Metal Jumpy. Metal Jumpy will be kept in the game for Milestone 5 and Bonus Levels.
 
 ## Haywire
 Not exactly sure how this would be added.
@@ -83,7 +84,8 @@ Should be added for Icy Island's cave levels, including Crystalline Cavern.
 ## Ice Flame
 Reskin of Flame.
 
-# New Tiles
+# Tiles
+* Every SuperTux Milestone 1 tile
 * Ice Spikes
 * Normal Spikes
 * Ice Blocks
@@ -94,7 +96,7 @@ Reskin of Flame.
 * New Snow Cave
 * New Pipes
 
-# New and Updated Music
+# Music
 - [ ] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
 - [ ] Salcon (Milestone 2) (Made by ???, made for SuperTux, not added yet) (Not sure who made this yet, but I'll look through the SuperTux commits to find out who made this)
 - [ ] Cold Day (Not made yet) (Will not replace Chipdisko)
