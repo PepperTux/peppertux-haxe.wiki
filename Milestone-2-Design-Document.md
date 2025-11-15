@@ -78,9 +78,13 @@ These are characters that help Tux that aren't playable.
 Would be Forest Island-only. Would have an enemy variant for the Ghost Forest that would be able to hurt Tux, but still be able to help Tux reach far away places or higher places. Would also be used for cutscenes, maybe.
 
 # New Tiles
-- Basically every 0.3.5a tile
-- Colored Blocks / Steel
+- Basically every 0.3.5a tile (Finished)
 - Web Decoration
+- New Ghost Forest tiles (either one based on the concept image or the 0.5 tiles) (0.5 tiles would still be in the game) (Finished?)
+- Stone (for a level where you climb a wall of stones) (Finished)
+- Stone background (Finished)
+- Dead Tree decal (but it'd be tiles now) (Finished)
+- Certain mushrooms from the Ghost Forest decals (but it'd be tiles now) (Finished)
 
 # Boss
 ## Ghost Tree
