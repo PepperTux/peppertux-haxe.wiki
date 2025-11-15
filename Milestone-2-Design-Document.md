@@ -79,13 +79,13 @@ Would be Forest Island-only. Would have an enemy variant for the Ghost Forest th
 Ghost Tree will work by being at the end of a level. It creates roots throughout the entire level that try to hit Tux and it creates Skullyhops through little portals and it’s mouth. When Tux hits it’s core (will be added when the image is remade), it dies.
 
 # New Music
-- [ ] Forest Dance (Made by Wansti, made for SuperTux, old version added but will be removed)
-- [ ] Rabbit Holes (Made by Wansti, made for SuperTux, old version added but will be removed)
-- [ ] Riding The Wind (Made by Wansti, made for SuperTux, not added yet)
-- [ ] The Great Gigantic Secret (Made by Wansti, made for SuperTux, not added yet)
-- [ ] Ghost Forest 1 (Made by Wansti, made for SuperTux, not added yet)
-- [ ] Ghost Forest 2 (Made by Wansti, made for SuperTux)
-- [ ] Dark Forest Keep (Made by Wansti, made for SuperTux, not added yet)
+- [x] Forest Dance (Made by Wansti, made for SuperTux, old version added but will be removed)
+- [x] Rabbit Holes (Made by Wansti, made for SuperTux, old version added but will be removed)
+- [x] Riding The Wind (Made by Wansti, made for SuperTux, not added yet)
+- [x] The Great Gigantic Secret (Made by Wansti, made for SuperTux, not added yet)
+- [x] Ghost Forest 1 (Made by Wansti, made for SuperTux, not added yet)
+- [x] Ghost Forest 2 (Made by Wansti, made for SuperTux)
+- [x] Dark Forest Keep (Made by Wansti, made for SuperTux, not added yet)
 
 # New Level Themes
 - Forest (Multiple backgrounds)
