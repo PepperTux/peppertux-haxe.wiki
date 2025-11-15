@@ -84,7 +84,7 @@ Should be added for cave levels, including Crystalline Cavern.
 ## Ice Flame
 Reskin of Flame.
 
-# Tiles
+# Tiles (Needed)
 * Every SuperTux Milestone 1 tile
 * Ice Spikes
 * Normal Spikes
@@ -94,11 +94,14 @@ Reskin of Flame.
 * Snow Castle
 * Icicle Decorations
 * New Snow Cave
-* New Pipes
+* Blue Pipe
+
+# Tiles (Not needed but would still be good to have)
+Basically every tile planned for future versions of this game. It'd be nice because then people can create levels using those tiles.
 
 # Music
 - [ ] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
-- [ ] Salcon (Milestone 2) (Made by ???, made for SuperTux, not added yet) (Not sure who made this yet, but I'll look through the SuperTux commits to find out who made this)
+- [ ] Salcon (Milestone 2) (Made by DJ Gentoo, made for SuperTux, not added yet)
 - [ ] Cold Day (Not made yet) (Will not replace Chipdisko)
 - [ ] Cold Day 2 (Not made yet) (Entirely different than Cold Day)
 - [ ] Freezing Night (Made by Vaesea, made for PepperTux, not added yet)
