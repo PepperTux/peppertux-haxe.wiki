@@ -42,7 +42,7 @@ Purple Snake is a simple Smartball replacement. It's a purple version of Green S
 Brown Snake is a simple Snowball replacement. It's a brown version of Green Snake. It's faster than Green Snake.
 
 ## Plant
-Plant is a simple Snowball replacement. What makes it different from the Snake is that it's big.
+Plant is a simple Spiky replacement.
 
 ## Tumbleweed
 Tumbleweed is a simple Bouncing Snowball replacement. It's faster but jumps less high.
