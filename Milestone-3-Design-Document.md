@@ -18,12 +18,18 @@ Water Droplet is a drop of water that bounces towards Tux. It's similar to Skull
 ## Totem
 Totem comes in three forms. Single Totem, Double Totem and Triple Totem. They're named after how many Totem heads are in the form. Tux can't kill these Totems, but he can stand on them. They can damage Tux by walking into him.
 
+There can be Totems with wings (Flying Totems) and Totems with candles (Candle Totems)
+
+Candle Totems will damage Tux if Tux stands on it, while Flying Totems will fly.
+
 ## Totem Jumpy
 Totem Jumpy is like a Single Totem that jumps like a Jumpy.
 
 # Enemies (Beach)
 ## Crab
 Crab is a simple Snowball replacement. You can find it in the PepperTux media repository.
+
+TODO: It needs to be remade, it's not good. 
 
 ## Brab
 Brab is a simple Smartball replacement. It's a recolored Crab, and as you can tell by the name, it's blue.
@@ -56,7 +62,7 @@ Livefire is a simple Spiky replacement.
 Master Totem is a Totem with 4 heads, a candle on top and wings. It uses it's wings to fly, obviously. However, it's on a bridge, and at the end of the bridge is a button, and if you press it, another button appears. You need to hit five buttons for the bridge to collapse, and while you do that, Master Totem creates Livefires from it's candle. This boss is similar to Bowser from Super Mario Bros or New Super Mario Bros on the DS, but more difficult. Master Totem also throws fireballs in front of itself.
 
 ## Bigfire
-Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3 sprites instead of 0.3.5a sprites. It acts like a normal livefire, but you've got to throw ice blocks at it to defeat it. You need to do that 5 times, and while you're doing that, Bigfire creates livefires, so you need to do it quick or the place will be full of livefires and Tux will be defeated instead!
+Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3 sprites instead of 0.3.5a sprites. It acts like a normal livefire, but you've got to throw iceblocks at it to defeat it. You need to do that 5 times, and while you're doing that, Bigfire creates livefires, so you need to do it quick or the place will be full of livefires and Tux will be defeated instead!
 
 # Tiles
 * Sand
@@ -67,15 +73,29 @@ Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3
 * Unisolid Jungle
 * Yellow Pipe (Already being added in Milestone 1)
 * Jungle Tree
-* Red Pipe
 * Volcano
 * Temple
 
 # Level Themes
 * Beach
-* Beach Sky
 * Underwater
 * Jungle
 * Jungle Treetop
 * Volcano
 * Temple
+
+# Music (All)
+- [ ] Tropical Isle (Would be used for the worldmap)
+
+# Music (Beach Levels)
+- [ ] Tropical Feels (Would be used as a level song)
+- [ ] Rocky Beach (Would be used as another level song)
+- [ ] Under The Sea (Would be used as an underwater level song)
+
+# Music (Jungle Levels)
+- [ ] Jungle Dance (Would be used as a level song)
+- [ ] Overgrown Jungle (Would be used as a level song)
+- [ ] Totem Temple (Would be used as a song for the temple level)
+
+# Music (Volcano)
+- [x] Waltz Of The Ghosts (Made by Aureolus_Omicron, made for OpenGameArt, not added yet)
