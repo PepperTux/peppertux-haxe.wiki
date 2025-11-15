@@ -1,13 +1,5 @@
-# Questions you might have
-Question 1: Isn't this Milestone 2?
-
-Answer 1: This was originally Milestone 2, but now all it's things are being added to Milestone 1, including improved levels, and more!
-
-Question 2: Is this gonna include the Forest World?
-
-Answer 2: No. That's for Milestone 2.
-
-#
+# Overview
+This is where it all starts.
 
 # Levels
 Levels that are currently in the repository need to be fixed and improved due to bugs that happened when I tried merging the tiles and the worldmap tiles in the same file. Welcome To PepperTux is being remade to be more easier for those who haven't even played SuperTux before.
