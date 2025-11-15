@@ -32,8 +32,6 @@ Metal Jumpy is the old SuperTux Jumpy. It's unable to be killed, but it can be f
 ## Old Bomb
 Old Bomb is the old SuperTux Bomb. It works the same as a blue bomb / Mr Bomb, but it takes less time to explode. Art made by Grumbel and made for SuperTux.
 
-TODO: Use new explosion
-
 <img width="42" height="40" alt="center" src="https://github.com/user-attachments/assets/511ce335-b1eb-42e8-a27b-170c2e8429c8" />
 
 ## Mr Rocket
@@ -59,6 +57,8 @@ This is the world with the most music.
 - [ ] Factory (Updated) (Originally made by Wansti, originally made for SuperTux) (Will be remade if it isn't just not used / replaced) (Will be used for a factory level in the castle that makes bomb enemies)
 - [ ] Nolok Fight (Will be used for phase 1 of the Nolok Fight)
 - [ ] Nolok Fight 2 (Will be used for phase 2 of the Nolok Fight)
+- [ ] Tux Victorious (Made by Wansti, made for SuperTux) (Will be used for the end of the fight)
+- [ ] PepperTux Credits (Not the SuperTux credits song, it has to last until the end of the credits cutscene)
 
 # Bosses
 ## Boss 2 / Penguin King (Miniboss)
