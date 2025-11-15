@@ -1,16 +1,3 @@
-# Questions You Might Have
-Question 1: Will this contain the Forest World?
-
-Answer 1: Yes, it will.
-
-Question 2: Is this design document final?
-
-Answer 2: No, it isn't.
-
-Question 3: Should this start being worked on now?
-
-Answer 3: No, not even Milestone 1 is finished yet. This should only be worked on after Milestone 1.
-
 # Overview
 The goal of Milestone 2 is to add another island to PepperTux, this one being the Forest Island. It’s not named Rooted Forest due to this being based on an older version of the Forest World from SuperTux.
 
@@ -33,6 +20,7 @@ There should be enemies for the Forest World in SuperTux, obviously, so that inc
 - Igel
 - Stony (Crystallo replacement)
 - Oak (Falls when Tux is near like a stalactite)
+- Forest Stalactite (A stalactite made out of rocks)
 
 # New Enemies (Ghost Forest-Only)
 There should be almost every enemy that was intended for the Ghost Forest or the Halloween Island in SuperTux, so that includes:
