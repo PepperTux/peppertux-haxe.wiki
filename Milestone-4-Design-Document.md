@@ -48,16 +48,16 @@ This is the world with the most music.
 - [ ] Rocks Of Evil (Will be used as one of the songs before reaching the peak)
 - [x] Peak Of The Mountains (Made by Vaesea, made for PepperTux) (Will be used as one of the songs after
 - [ ] Snow Of All Evil
-- [ ] Ice Level / Ice Music (Made by ZhayTee, made for SuperTux) (Will be used for a sky level, with a key placed at the end)
+- [x] Ice Level / Ice Music (Made by ZhayTee, made for SuperTux) (Will be used for a sky level, with a key placed at the end)
 - [ ] Mountain River (Will be used for a water level, with a key placed at the end)
 - [ ] Under The Peak (Will be used for a cave level, with a key placed at the end)
 - [ ] The Mountain's Forest (Will be used for a level similar to Tree Fortress, with a key placed at the end)
 - [ ] Lava On The Mountain (Will be used for a mountain level with lava, with a key placed at the end)
-- [ ] Nolok's Castle (Made by Vaesea, made for PepperTux)
+- [x] Nolok's Castle (Made by Vaesea, made for PepperTux)
 - [ ] Factory (Updated) (Originally made by Wansti, originally made for SuperTux) (Will be remade if it isn't just not used / replaced) (Will be used for a factory level in the castle that makes bomb enemies)
 - [ ] Nolok Fight (Will be used for phase 1 of the Nolok Fight)
 - [ ] Nolok Fight 2 (Will be used for phase 2 of the Nolok Fight)
-- [ ] Tux Victorious (Made by Wansti, made for SuperTux) (Will be used for the end of the fight)
+- [x] Tux Victorious (Made by Wansti, made for SuperTux) (Will be used for the end of the fight)
 - [ ] PepperTux Credits (Not the SuperTux credits song, it has to last until the end of the credits cutscene)
 
 # Bosses
