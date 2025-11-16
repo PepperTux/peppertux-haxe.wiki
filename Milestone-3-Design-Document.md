@@ -1,5 +1,5 @@
 # Overview
-The goal of Milestone 3 is to add a new island, the Tropical Island, to PepperTux. This means there won't be a Desert Island, and Milestone 4 will exist which will add a Snow Mountain world.
+The goal of Milestone 3 is to add a new island, the Tropical Island, to PepperTux, and Milestone 4 will exist which will add a Snow Mountain world.
 
 # New Actions for Tux
 ## Swimming
@@ -34,8 +34,12 @@ TODO: It needs to be remade, it's not good.
 ## Brab
 Brab is a simple Smartball replacement. It's a recolored Crab, and as you can tell by the name, it's blue.
 
+TODO: It needs to be remade, it's not good. 
+
 ## Grab
 Grab is a simple Snowball replacement. It's a recolored Crab, and as you can tell by the name, it's green. It's faster than Crab.
+
+TODO: It needs to be remade, it's not good. 
 
 # Enemies (Jungle)
 ## Green Snake
@@ -88,13 +92,13 @@ Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3
 - [ ] Tropical Isle (Would be used for the worldmap)
 
 # Music (Beach Levels)
-- [ ] Tropical Feels (Would be used as a level song)
+- [x] Tropical Feels (Song made by K. Jose, song made for Modarchive, not added yet) (Would be used as a level song)
 - [ ] Rocky Beach (Would be used as another level song)
 - [ ] Under The Sea (Would be used as an underwater level song)
 
 # Music (Jungle Levels)
-- [ ] Jungle Dance (Would be used as a level song)
-- [ ] Overgrown Jungle (Would be used as a level song)
+- [x] Jungle Dance (Song made by Vaesea, made for PepperTux) (Not added yet) (Would be used as a level song)
+- [x] Overgrown Jungle (Song made by Vaesea, made for PepperTux) (Not added yet) (Would be used as a level song)
 - [ ] Totem Temple (Would be used as a song for the temple level)
 
 # Music (Volcano)
