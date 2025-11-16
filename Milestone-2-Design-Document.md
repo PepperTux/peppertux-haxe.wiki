@@ -78,6 +78,8 @@ Would be Forest Island-only. Would have an enemy variant for the Ghost Forest th
 ## Ghost Tree
 Ghost Tree will work by being at the end of a level. It creates roots throughout the entire level that try to hit Tux and it creates Skullyhops through little portals and it’s mouth. When Tux hits it’s core (will be added when the image is remade), it dies.
 
+TODO: Remake Ghost Tree sprites
+
 # New Music
 - [x] Forest Dance (Made by Wansti, made for SuperTux, old version added but will be removed)
 - [x] Rabbit Holes (Made by Wansti, made for SuperTux, old version added but will be removed)
