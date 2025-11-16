@@ -1,3 +1,7 @@
+# GiitHub Repository
+- Add Issue Templates
+- Add workflows for Windows, Mac OS and Linux
+
 # Levels
 - Finish Icy Island levels (Being worked on)
 - Add "Extra Island" (For Icy Island bonus levels) (Not high priority)
