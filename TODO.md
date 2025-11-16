@@ -56,7 +56,6 @@
 - Add Leafman (Not high priority)
 - Add Big Ghost (Not high priority)
 - Add Small Ghost (Not high priority)
-- Add Little Tree (Not high priority)
 
 # Tiles
 - Add Waterfall Tiles (not high priority)
