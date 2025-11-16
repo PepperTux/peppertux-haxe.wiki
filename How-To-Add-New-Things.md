@@ -33,4 +33,4 @@ https://doc.mapeditor.org/en/stable/manual/introduction/
 https://www.youtube.com/watch?v=ZwaomOYGuYo (This looks like it's more for an rpg, but you can still use it for levels and worldmaps)
 
 ## Worldmaps
-Unfortunately, to add new worldmaps, the code would need to be edited right now, but it's the same as making a level, just with different objects. Level objects will not work with worldmaps.
+Unfortunately, to add new worldmaps, the code would need to be edited, but it's the same as making a level, just with different objects. Level objects will not work with worldmaps and worldmap objects will not work with levels.
