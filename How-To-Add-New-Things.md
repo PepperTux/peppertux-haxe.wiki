@@ -22,3 +22,15 @@ Also, make sure your images are the same size.
 
 ## Music
 Make it an .ogg file and put it in the music folder.
+
+## Levels
+Download the latest version of Tiled, then download the source code of PepperTux. You need to be able to compile the game to test your level. Then, open base.tmx, make your level, make sure you put a goal above the level (it will automatically extend so the player can reach it) in the "Level" object layer and make sure you put solid squares in the "Solid" object layer so Tux doesn't immediately fall when playing. Also, make sure you use copies of the objects at the top of the level and remove the ones on top of the level once you're finished with the level. Then, save your level. It has to have a .tmx extension at the end of it otherwise it won't work. Make sure you deleted the text! Then, add the level to the worldmap by either adding a new level dot or by replacing an old one's level path (it has to be the full path, so assets/data/levels/newlevel.tmx). Then, test your level, make sure the Jumpys aren't Snowballs. Once you're done and once you've confirmed the player can win in the level, you can put it in a pull request and if it's not extremely unfinished or extremely bad, it can be approved and added.
+
+If you know how to make ReTux levels, you also probably know how to make PepperTux levels.
+
+Some useful Tiled stuff is here:
+https://doc.mapeditor.org/en/stable/manual/introduction/
+https://www.youtube.com/watch?v=ZwaomOYGuYo (This looks like it's more for an rpg, but you can still use it for levels and worldmaps)
+
+## Worldmaps
+Unfortunately, to add new worldmaps, the code would need to be edited right now, but it's the same as making a level, just with different objects. Level objects will not work with worldmaps.
