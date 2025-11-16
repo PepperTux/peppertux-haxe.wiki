@@ -4,14 +4,15 @@
 
 # Levels
 - Finish Icy Island levels (Being worked on)
+- Replace Old Bombs with Mr Bombs (Old Bombs are now for Snow Mountain)
+- Replace Metal Jumpys with Snow Jumpys (Metal Jumpys are now for Snow Mountain)
 - Add "Extra Island" (For Icy Island bonus levels) (Not high priority)
 - Add "Christmas World" (If Milestone 1 is released near or on christmas, could wait until Milestone 2)
 - If two or more custom levels are made that are future milestone things, add "Waiting Island" (Could wait until Milestone 3, may never happen)
 
 # Story
-- Add Intro Image (being worked on)
-- Add Intro (being worked on)
-- Add Outro Image (being worked on)
+- Add new Intro image (Being worked on)
+- Add new Outro Image (Not high priority)
 - Add Outro (Not high priority) (Can't be worked on until castle level is done)
 
 # Objects
@@ -21,24 +22,41 @@
 - Add checkpoints
 
 # Enemies
-- Add all SuperTux Milestone 1 enemies
-- Add new Mrs Snowball spritesheet
+- Add Flame
 - Add Mrs Iceblock
 - Add Snowman
-- Add Kamikaze Snowball
-- Add new Mr Bomb (Blue Mr Bomb) (Replace all Old Bombs with Snow Jumpys, as Old Bomb will be in Snow Mountain)
-- Add Snow Jumpy (Replace all Metal Jumpys with Snow Jumpys, as Metal Jumpy will be in Snow Mountain)
-- Add Haywire (Optional, as this would likely be difficult)
+- Add Kamikaze Snowball and Cannon
 - Add Crystallo
 - Add Jumping Fish
 - Add Swimming Fish
 - Add Innocent / Harmless Fish
-- Add Icecrusher (Small and big)
+- Add Icecrusher (Small)
+- Add Icecrusher (Big)
 - Add Ice Flame
 - Add Ghost Flame
 - Add Short Fuse
 - Add Kugelblitz (Faster, larger flame)
-- Make Nolok sprite for intro (being worked on, check media repository)
+- Add Flying Spiky (Not high priority)
+- Add Evil Penguin (Not high priority)
+- Add Igel (Not high priority)
+- Add Crystallo
+- Test Kirby
+- Add Mole (Not high priority)
+- Add Mr Tree (Not high priority)
+- Add Owl (Will likely use 0.6.3 Owl instead) (Not high priority)
+- Add Skullyhop (Not high priority)
+- Add Leafless Mr Tree (I forgot the name of it) (Not high priority)
+- Add Spidermite (Not high priority)
+- Add Tumbleweed (Not high priority)
+- Add Desert / Brown Tumbleweed (Not high priority)
+- Add Yeti (Not high priority yet)
+- Add Zeekling (Not high priority)
+- Add Livefire (Not high priority)
+- Add Snake
+- Add Leafman (Not high priority)
+- Add Big Ghost (Not high priority)
+- Add Small Ghost (Not high priority)
+- Add Little Tree (Not high priority)
 
 # Tiles
 - Add Waterfall Tiles (not high priority)
