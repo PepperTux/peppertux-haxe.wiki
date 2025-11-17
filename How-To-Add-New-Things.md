@@ -5,7 +5,7 @@ So, you want to add things to PepperTux but you don't know how? Here's how to do
 If you know how to make a game in HaxeFlixel, you know how to do this. Just put it in the correct folder, or if you're not sure, tell me and if it's a pull request you're trying to make, I could put the code in the correct folder on your pull request .
 
 ## Tiles
-Tiles go into the normalTiles image. A version of that image but more clean and easy to find things in would be appreciated, but if it will break levels, fix the levels before making the pull request.
+Tiles go into the normalTiles image. A version of that image but more clean and easy to find things in would be appreciated, but if it will break levels, fix the levels before making the pull request. It's best not to change the width of the image at all, as that's what breaks it.
 
 ## XML Spritesheets
 Spritesheets need an xml file. I use a Friday Night Funkin' Spritesheet and XML generator for this. Here are the options I use and recommend using.
