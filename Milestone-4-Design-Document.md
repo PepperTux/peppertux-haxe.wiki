@@ -12,7 +12,8 @@ TODO: Make animations. I can do this as I have the xcf file for this that won't 
 ## Evil Penguin
 Evil Penguin is a simple cannon replacement. It shoots metal balls from it’s mouth. It can be damaged by jumping on it. It looks like Penny but evil. The sprite is made by Grumbel and made for SuperTux.
 
-TODO: Make animations and spritesheet
+TODO: Make animations and spritesheet (Just an idle image and a squished image)
+
 TODO 2: Add metal ball to the game
 
 <img width="95" height="74" alt="image" src="https://github.com/user-attachments/assets/1dc00bcb-11f0-434c-a7a9-65b27c0bee99" />
