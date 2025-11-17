@@ -82,6 +82,15 @@ Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3
 * Volcano
 * Temple
 
+# Worldmap Tiles
+* Sand
+* Beach Decorations (including, but not limited to: Palm Trees (coconut + no coconut) and coconuts)
+* Stone
+* Jungle
+* Jungle Decorations (Including, but not limited to: Trees)
+* Volcano
+* Temple
+
 # Level Themes
 * Beach
 * Underwater
