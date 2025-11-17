@@ -79,10 +79,17 @@ TODO: Remake Nolok sprite (all sprites are already done but they need to be rema
 That was a lot of words.
 
 # Tiles
+- Snow Mountain (Finished)
+- Industrial (Finished)
+- Industrial Unisolid (Finished)
+- Nolok's Castle (Castle Background in SuperTux) (Finished)
+
+# Worldmap Tiles
 - Snow Mountain
-- Industrial
-- Industrial Unisolid
-- Nolok's Castle (Castle Background in SuperTux)
+- Crystals (I'm not sure these are in the game, but yes they are finished since they're from SuperTux)
+- Rocks with snow on them
+- Nolok Keys (Finished)
+- Nolok's Castle (Only outside the castle, since it will be similar to the old Forest Castle
 
 # Level Themes
 - Snow Mountain
