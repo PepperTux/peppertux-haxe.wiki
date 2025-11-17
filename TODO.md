@@ -1,6 +1,6 @@
 # GiitHub Repository
 - Add Issue Templates
-- Add workflows for Windows, Mac OS and Linux
+- Fix workflow / ci (Not high priority)
 
 # Levels
 - Finish Icy Island levels (Being worked on)
