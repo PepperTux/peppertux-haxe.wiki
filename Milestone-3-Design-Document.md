@@ -16,11 +16,13 @@ Juicebox is a swimming bomb enemy, similar to Dive Mine. When Tux gets close, it
 Water Droplet is a drop of water that bounces towards Tux. It's similar to Skullyhop.
 
 ## Totem
-Totem comes in three forms. Single Totem, Double Totem and Triple Totem. They're named after how many Totem heads are in the form. Tux can't kill these Totems, but he can stand on them. They can damage Tux by walking into him.
+Totem comes in three forms. Single Totem, Double Totem and Triple Totem. They're named after how many Totem heads are in the form. Tux can't kill these Totems, but he can stand on them. They can damage Tux by walking into him. Only the walking Totems can be more than one Totem.
 
 There can be Totems with wings (Flying Totems) and Totems with candles (Candle Totems)
 
 Candle Totems will damage Tux if Tux stands on it, while Flying Totems will fly.
+
+TODO: Remake Totem images
 
 ## Totem Jumpy
 Totem Jumpy is like a Single Totem that jumps like a Jumpy.
