@@ -68,11 +68,21 @@ Would be Forest Island-only. Would have an enemy variant for the Ghost Forest th
 # New Tiles
 - Basically every 0.3.5a tile (Finished)
 - Web Decoration
-- New Ghost Forest tiles (either one based on the concept image or the 0.5 tiles) (0.5 tiles would still be in the game) (Finished?)
+- New Ghost Forest tiles (either one based on the concept image or the 0.5 tiles) (0.5 tiles would still be in the game)
 - Stone (for a level where you climb a wall of stones) (Finished)
 - Stone background (Finished)
 - Dead Tree decal (but it'd be tiles now) (Finished)
 - Certain mushrooms from the Ghost Forest decals (but it'd be tiles now) (Finished)
+- Forest Exits (Finished)
+
+# New Worldmap Tiles
+Forest (Finished)
+
+Ghost Forest (purple version of Forest if the 0.5 tiles are used, or rocks with small amounts of grass if Ghost Forest concept-like tiles are made)
+
+Forest Decorations (Finished)
+
+Ghost Forest Decorations
 
 # Boss
 ## Ghost Tree
@@ -81,13 +91,14 @@ Ghost Tree will work by being at the end of a level. It creates roots throughout
 TODO: Remake Ghost Tree sprites
 
 # New Music
-- [x] Forest Dance (Made by Wansti, made for SuperTux, old version added but will be removed)
-- [x] Rabbit Holes (Made by Wansti, made for SuperTux, old version added but will be removed)
-- [x] Riding The Wind (Made by Wansti, made for SuperTux, not added yet)
-- [x] The Great Gigantic Secret (Made by Wansti, made for SuperTux, not added yet)
-- [x] Ghost Forest 1 (Made by Wansti, made for SuperTux, not added yet)
+- [x] Forest Dance (Made by Wansti, made for SuperTux)
+- [x] Rabbit Holes (Made by Wansti, made for SuperTux)
+- [x] Riding The Wind (Made by Wansti, made for SuperTux)
+- [x] The Great Gigantic Secret (Made by Wansti, made for SuperTux)
+- [x] Ghost Forest 1 (Made by Wansti, made for SuperTux)
 - [x] Ghost Forest 2 (Made by Wansti, made for SuperTux)
-- [x] Dark Forest Keep (Made by Wansti, made for SuperTux, not added yet)
+- [x] Dark Forest Keep (Made by Wansti, made for SuperTux)
+- [x] Forest Theme / Forest Prophecy reEducated (Made by Tobias Frei and Wansti, made for ???, but it exists in SuperTux)
 
 # New Level Themes
 - Forest (Multiple backgrounds)
