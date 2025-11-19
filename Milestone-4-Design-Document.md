@@ -1,5 +1,5 @@
 # Overview
-The goal of Milestone 5 is to add the final main world, Snow Mountain, to PepperTux. It’s known in SuperTux as Mountain Peak. This world is unique as it’s not an island, but it’s a mountain that the player has to climb up.
+The goal of Milestone 4 is to add the final main world, Snow Mountain, to PepperTux. It’s known in SuperTux as Mountain Peak. This world is unique as it’s not an island, but it’s a mountain that the player has to climb up.
 
 # Enemies
 ## Flying Spiky
