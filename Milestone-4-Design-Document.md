@@ -73,7 +73,7 @@ TODO: Create images and spritesheet. It can walk, jump, and shoot metal balls at
 ## Nolok (Boss)
 Nolok is the final boss. He works by throwing Bombs, Bouncing Snowballs and fireballs at the player. When the player reaches him and jumps on his head, he goes to a different side and does the same thing. It's also worth noting he's invincible while moving to the left or right and he can jump while staying in the position he's in. When he's down to 2 health, he finally makes things interesting by getting into a helicopter (helicopter sprites need to be made! I'm not just gonna use the 0.0.x one or the 0.7 one) and the player gets into a helicopter and it turns into a game of throwing bombs at the player and the player having to throw 15 fireballs at the helicopter using their helicopter to decrease Nolok's health by 1. When he's defeated, a cutscene will play of his helicopter being destroyed and going down to the ground, while Tux controls his helicopter to get to the castle to finally get Penny out of the castle. Once Tux and Penny are out of the castle, the credits start with Tux and Penny going back to Icy Island from Snow Mountain, visiting all the main worlds along the way, including Snow Mountain, Tropical Island's jungle, Tropical Island's beach, the Ghost Forest, Forest Island and Icy Island. Then, at the end, Tux and Penny have a picnic again, this time without Nolok.
 
-TODO: Make spritesheet
+TODO: Make spritesheet, also the image below is outdated.
 
 <img width="160" height="256" alt="walk_3" src="https://github.com/user-attachments/assets/422bbbc0-1c37-4066-a590-fe631b1daa9c" />
 
@@ -104,3 +104,11 @@ That was a lot of words.
 
 # SuperTux Images to use as inspiration
 Everything here is made by Grumbel and made for SuperTux unless said otherwise.
+
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/90fe9c74-5aa7-4ddf-b5ed-80888c6faedb" />
+
+<img width="507" height="574" alt="tilemapmountain2" src="https://github.com/user-attachments/assets/91beb6a6-16cf-4b4d-9fcf-ed88a9c30c71" />
+
+<img width="1280" height="800" alt="cave7" src="https://github.com/user-attachments/assets/c0084e4d-a23f-42a5-9658-0c3e36160462" />
+
+<img width="1280" height="800" alt="icelavacave" src="https://github.com/user-attachments/assets/a0cf3aa8-cc29-4dda-85af-f6a62d30e13d" />
