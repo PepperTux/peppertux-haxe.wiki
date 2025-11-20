@@ -18,11 +18,9 @@ Water Droplet is a drop of water that bounces towards Tux. It's similar to Skull
 ## Totem
 Totem comes in three forms. Single Totem, Double Totem and Triple Totem. They're named after how many Totem heads are in the form. Tux can't kill these Totems, but he can stand on them. They can damage Tux by walking into him. Only the walking Totems can be more than one Totem.
 
-There can be Totems with wings (Flying Totems) and Totems with candles (Candle Totems)
+There can be Totems with wings (Flying Totems).
 
-Candle Totems will damage Tux if Tux stands on it, while Flying Totems will fly.
-
-TODO: Remake Totem images
+TODO: Remake Totem images (currently in progress)
 
 ## Totem Jumpy
 Totem Jumpy is like a Single Totem that jumps like a Jumpy.
@@ -110,7 +108,8 @@ Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3
 # Music (Jungle Levels)
 - [x] Jungle Dance (Song made by Vaesea, made for PepperTux) (Not added yet) (Would be used as a level song)
 - [x] Overgrown Jungle (Song made by Vaesea, made for PepperTux) (Not added yet) (Would be used as a level song)
+- [x] As Silly As Possible (Song made by K. Jose, song made for Modarchive, not added yet) (Would be used as a level song)
 - [ ] Totem Temple (Would be used as a song for the temple level)
 
 # Music (Volcano)
-- [x] Waltz Of The Ghosts (Made by Aureolus_Omicron, made for OpenGameArt, not added yet)
+- [x] Waltz Of The Ghosts (Made by Aureolus_Omicron, made for OpenGameArt, not added yet) (Would be updated to use Airfont 340)
