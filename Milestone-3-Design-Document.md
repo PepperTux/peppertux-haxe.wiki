@@ -57,6 +57,9 @@ Plant is a simple Spiky replacement.
 ## Tumbleweed
 Tumbleweed is a simple Bouncing Snowball replacement. It's faster but jumps less high.
 
+## Leafman
+Leafman is a simple Spiky replacement, but small and faster.
+
 # Enemies (Volcano)
 ## Livefire
 Livefire is a simple Spiky replacement.
