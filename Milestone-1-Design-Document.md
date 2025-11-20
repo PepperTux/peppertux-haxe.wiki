@@ -2,7 +2,7 @@
 This is where it all starts.
 
 # Levels
-Levels that are currently in the repository need to be fixed and improved due to bugs that happened when I tried merging the tiles and the worldmap tiles in the same file. Welcome To PepperTux is being remade to be more easier for those who haven't even played SuperTux before.
+Some levels that are currently in the repository need to be improved to use new features.
 
 # Objects
 There should be every object from SuperTux Milestone 1 and the ones below.
@@ -92,18 +92,17 @@ Reskin of Flame.
 Basically every tile planned for future versions of this game. It'd be nice because then people can create levels using those tiles.
 
 # Music
-- [x] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
-- [x] Salcon (Milestone 2) (Made by DJ Gentoo, made for SuperTux, not added yet)
-- [ ] Cold Day (Not made yet) (Will not replace Chipdisko)
+- [x] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux)
+- [x] Salcon (Milestone 2) (Made by DJ Gentoo, made for SuperTux)
+- [x] Cold Day (Made by Vaesea, made for PepperTux, not added yet) (Will not replace Chipdisko)
 - [ ] Cold Day 2 (Not made yet) (Entirely different than Cold Day)
-- [x] Freezing Night (Made by Vaesea, made for PepperTux, not added yet)
-- [x] Airship Song (Orchestral Remix) (Made by Bart and remaxim, made for OpenGameArt, not added yet)
-- [x] The Cave (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
-- [x] Arctic Darkness (Made by AnatolyStev, made for PepperTux, not added yet) (For cave levels, will not replace The Cave)
-- [x] The Fortress (Milestone 2) (Made by Wansti, made for SuperTux, not added yet)
-- [x] Boss Attack (Made by Wansti, made for SuperTux, not added yet)
-- [x] Boss Attack 07 (Made by Wansti, made for SuperTux, not added yet)
-- [x] Crystal Cave + Mysterious Ambience (Made by cynicmusic and congusbongus, made for OpenGameArt and Pixelsphere, not added yet)44
+- [x] Freezing Night (Made by Vaesea, made for PepperTux)
+- [x] Airship Song (Orchestral Remix) (Made by Bart and remaxim, made for OpenGameArt)
+- [x] The Cave (Milestone 2) (Made by Wansti, made for SuperTux)
+- [x] Arctic Darkness (Made by AnatolyStev, made for PepperTux) (For cave levels, will not replace The Cave)
+- [x] The Fortress (Milestone 2) (Made by Wansti, made for SuperTux)
+- [x] Boss Attack (Made by Wansti, made for SuperTux)
+- [x] Boss Attack 07 (Made by Wansti, made for SuperTux)
 
 # Random SuperTux Images that could be used as inspiration
 All of these are made for SuperTux and made by Grumbel unless said otherwise.
