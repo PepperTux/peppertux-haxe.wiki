@@ -3,8 +3,8 @@
 
 # Levels
 - Finish Icy Island levels (Being worked on)
-- Replace Old Bombs with Mr Bombs (Old Bombs are now for Snow Mountain)
-- Replace Metal Jumpys with Snow Jumpys (Metal Jumpys are now for Snow Mountain)
+- Replace Old Bombs with Mr Bombs (Old Bombs are now for Snow Mountain) (Being worked on)
+- Replace Metal Jumpys with Snow Jumpys (Metal Jumpys are now for Snow Mountain) (Being worked on)
 - Add "Extra Island" (For Icy Island bonus levels) (Not high priority)
 - Add "Christmas World" (If Milestone 1 is released near or on christmas, could wait until Milestone 2)
 - If two or more custom levels are made that are future milestone things, add "Waiting Island" (Could wait until Milestone 3, may never happen)
@@ -82,9 +82,9 @@
 - Add Spritesheet Editor (Not high priority) (Being able to make your own spritesheet) (May never happen)
 
 # HUD
-- Add new font (Not high priority)
+- Add new font (Being worked on)
 
 # Bugs
 - Fix Goal Size (Being worked on) (Happens on Windows too)
-- Fix bomb explosion being able to be killed by Tux or Iceblock
+- Fix bomb explosion being able to be killed by Tux or Iceblock (Being worked on)
 - Fix enemies being able to walk through each other (Not high priority) (May cause Iceblock to not go through enemies when MovingSquished?)
