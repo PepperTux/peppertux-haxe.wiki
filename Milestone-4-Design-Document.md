@@ -56,8 +56,8 @@ This is the world with the most music.
 - [ ] Lava On The Mountain (Will be used for a mountain level with lava, with a key placed at the end)
 - [x] Nolok's Castle (Made by Vaesea, made for PepperTux)
 - [ ] Factory (Updated) (Originally made by Wansti, originally made for SuperTux) (Will be remade if it isn't just not used / replaced) (Will be used for a factory level in the castle that makes bomb enemies)
-- [ ] Nolok Fight (Will be used for phase 1 of the Nolok Fight)
-- [ ] Nolok Fight 2 (Will be used for phase 2 of the Nolok Fight)
+- [x] Nolok Boss (Will be used for phase 1 of the Nolok Fight)
+- [ ] Nolok Boss 2 (Will be used for phase 2 of the Nolok Fight)
 - [x] Tux Victorious (Made by Wansti, made for SuperTux) (Will be used for the end of the fight)
 - [ ] PepperTux Credits (Not the SuperTux credits song, it has to last until the end of the credits cutscene)
 
