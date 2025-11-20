@@ -1,6 +1,5 @@
 # GiitHub Repository
 - Add Issue Templates
-- Fix workflow / ci (Not high priority)
 
 # Levels
 - Finish Icy Island levels (Being worked on)
