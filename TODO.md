@@ -1,3 +1,6 @@
+# Info
+Most have been moved to the Milestone 1 Project Page.
+
 # GiitHub Repository
 - Add Issue Templates
 
