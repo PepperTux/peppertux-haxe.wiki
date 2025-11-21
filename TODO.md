@@ -13,7 +13,6 @@
 
 # Objects
 - Add Newly-Added-To-The-M1-Design-Document Objects
-- Add unisolid collision
 - Add killing enemies when they're on a bonus / brick block and the block is hit
 - Add checkpoints
 
@@ -55,12 +54,6 @@
 
 # Tiles
 - Add Waterfall Tiles (not high priority)
-- Add tiles for the background that move slower (for bonus levels, not high priority) (could be delayed until Milestone 2)
-- Merge normalTiles and worldmapTiles together in one file (normalTiles) (not high priority) (could be delayed until Milestone 2)
-
-# Backgrounds
-- Add new backgrounds
-- Make all backgrounds be 1280x736 (It could be more than 1280)
 
 # Tux
 - Add backflipping (Not high priority)
@@ -69,8 +62,7 @@
 - Replace cape with stars (Temporary if I make power-ups more unique, but the cape would have to be remade)
 
 # Music
-- Add SuperTux Milestone 2 remixes of certain songs like The Cave and The Fortress
-- Add replacements of VOC Daytime and VOC Daytime 2
+- Add replacement of VOC Daytime 2
 
 # New Features
 - Add Polymod (Not high priority)
@@ -78,10 +70,6 @@
 - Add Character Editor (Not high priority) (Being able to pick an enemy and choose your own sprite for it, maybe also changing a few variables) (May never happen)
 - Add Spritesheet Editor (Not high priority) (Being able to make your own spritesheet) (May never happen)
 
-# HUD
-- Add new font (Being worked on)
-
 # Bugs
-- Fix Goal Size (Being worked on) (Happens on Windows too)
-- Fix bomb explosion being able to be killed by Tux or Iceblock (Being worked on)
+- Fix Goal Size (Not high priority) (Happens on Windows too)
 - Fix enemies being able to walk through each other (Not high priority) (May cause Iceblock to not go through enemies when MovingSquished?)
