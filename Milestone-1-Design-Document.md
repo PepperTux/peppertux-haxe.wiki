@@ -94,7 +94,7 @@ Basically every tile planned for future versions of this game. It'd be nice beca
 # Music
 - [x] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux) (Will be used for the title screen)
 - [x] Salcon (Milestone 2) (Made by DJ Gentoo, made for SuperTux) (Will be used for the worldmap)
-- [ ] Mortimer's Chipdisko (Made by Mortimer Twang, made for Modarchive?) (Will be used for morning levels)
+- [x] Mortimer's Chipdisko (Made by Mortimer Twang, made for Modarchive?) (Will be used for morning levels)
 - [x] Cold Day (Made by Vaesea, made for PepperTux) (Will not replace Chipdisko) (Will be used for morning levels too)
 - [ ] Cold Day 2 (Not made yet) (Entirely different than Cold Day) (Will also be used for morning levels)
 - [x] Freezing Night (Made by Vaesea, made for PepperTux) (Will be used for night levels)
