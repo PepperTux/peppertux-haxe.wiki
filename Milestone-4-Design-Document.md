@@ -12,7 +12,7 @@ TODO: Make animations. I can do this as I have the xcf file for this that won't 
 ## Evil Penguin
 Evil Penguin is a simple cannon replacement. It shoots metal balls from it’s mouth. It can be damaged by jumping on it. It looks like Penny but evil. The sprite is made by Grumbel and made for SuperTux.
 
-TODO: Make animations and spritesheet (Just an idle image and a squished image)
+TODO: Make animations and spritesheet (Just an idle image, shooting-metal-ball-at-tux image and a squished image)
 
 TODO 2: Add metal ball to the game
 
@@ -47,8 +47,8 @@ This is the world with the most music.
 - [x] Over The Blue Mountains (Made by FilipOK, made for PepperTux)
 - [ ] Climbing To The Peak (Will be used as one of the songs before reaching the peak)
 - [ ] Rocks Of Evil (Will be used as one of the songs before reaching the peak)
-- [x] Peak Of The Mountains (Made by Vaesea, made for PepperTux) (Will be used as one of the songs after
-- [ ] Snow Of All Evil
+- [x] Peak Of The Mountains (Made by Vaesea, made for PepperTux) (Will be used as one of the songs after reaching the peak)
+- [ ] Snow Of Evil (Will be used as one of the songs ater reaching the peak)
 - [x] Ice Level / Ice Music (Made by ZhayTee, made for SuperTux) (Will be used for a sky level, with a key placed at the end)
 - [ ] Mountain River (Will be used for a water level, with a key placed at the end)
 - [ ] Under The Peak (Will be used for a cave level, with a key placed at the end)
