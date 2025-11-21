@@ -8,7 +8,6 @@
 - If two or more custom levels are made that are future milestone things, add "Waiting Island" (Could wait until Milestone 3, may never happen)
 
 # Story
-- Add new Intro image (Being worked on)
 - Add new Outro Image (Not high priority)
 - Add Outro (Not high priority) (Can't be worked on until castle level is done)
 
