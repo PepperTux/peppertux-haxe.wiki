@@ -42,6 +42,11 @@ TODO: Remake Mr Rocket images. Once that is done, they need to be put into a spr
 
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/840d6a16-280e-4b32-a390-f348ccb4f7e1" />
 
+## Metalblock
+Metalblock works the same way as Iceblock did in extremely old Godot PepperTux (but not the more recent one) versions, by throwing ice (or metal) at Tux.
+
+TODO: Make and add an image here along with the ice (or metal) projectile
+
 # Music
 This is the world with the most music.
 - [x] Over The Blue Mountains (Made by FilipOK, made for PepperTux)
