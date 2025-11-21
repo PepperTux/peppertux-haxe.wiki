@@ -35,7 +35,6 @@
 - Add Evil Penguin (Not high priority)
 - Add Igel (Not high priority)
 - Add Crystallo
-- Test Kirby
 - Add Mole (Not high priority)
 - Add Mr Tree (Not high priority)
 - Add Owl (Will likely use 0.6.3 Owl instead) (Not high priority)
