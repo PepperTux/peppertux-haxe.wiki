@@ -3,8 +3,6 @@
 
 # Levels
 - Finish Icy Island levels (Being worked on)
-- Replace Old Bombs with Mr Bombs (Old Bombs are now for Snow Mountain) (Being worked on)
-- Replace Metal Jumpys with Snow Jumpys (Metal Jumpys are now for Snow Mountain) (Being worked on)
 - Add "Extra Island" (For Icy Island bonus levels) (Not high priority)
 - Add "Christmas World" (If Milestone 1 is released near or on christmas, could wait until Milestone 2)
 - If two or more custom levels are made that are future milestone things, add "Waiting Island" (Could wait until Milestone 3, may never happen)
