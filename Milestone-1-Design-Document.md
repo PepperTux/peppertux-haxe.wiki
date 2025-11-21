@@ -92,17 +92,17 @@ Reskin of Flame.
 Basically every tile planned for future versions of this game. It'd be nice because then people can create levels using those tiles.
 
 # Music
-- [x] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux)
-- [x] Salcon (Milestone 2) (Made by DJ Gentoo, made for SuperTux)
-- [x] Cold Day (Made by Vaesea, made for PepperTux, not added yet) (Will not replace Chipdisko)
-- [ ] Cold Day 2 (Not made yet) (Entirely different than Cold Day)
-- [x] Freezing Night (Made by Vaesea, made for PepperTux)
-- [x] Airship Song (Orchestral Remix) (Made by Bart and remaxim, made for OpenGameArt)
-- [x] The Cave (Milestone 2) (Made by Wansti, made for SuperTux)
-- [x] Arctic Darkness (Made by AnatolyStev, made for PepperTux) (For cave levels, will not replace The Cave)
-- [x] The Fortress (Milestone 2) (Made by Wansti, made for SuperTux)
-- [x] Boss Attack (Made by Wansti, made for SuperTux)
-- [x] Boss Attack 07 (Made by Wansti, made for SuperTux)
+- [x] SuperTux Theme (Milestone 2) (Made by Wansti, made for SuperTux) (Will be used for the title screen)
+- [x] Salcon (Milestone 2) (Made by DJ Gentoo, made for SuperTux) (Will be used for the worldmap)
+- [ ] Mortimer's Chipdisko (Made by Mortimer Twang, made for Modarchive?) (Will be used for morning levels)
+- [x] Cold Day (Made by Vaesea, made for PepperTux) (Will not replace Chipdisko) (Will be used for morning levels too)
+- [ ] Cold Day 2 (Not made yet) (Entirely different than Cold Day) (Will also be used for morning levels)
+- [x] Freezing Night (Made by Vaesea, made for PepperTux) (Will be used for night levels)
+- [x] Airship Song (Orchestral Remix) (Made by Bart and remaxim, made for OpenGameArt) (Will be used for sky levels)
+- [x] The Cave (Milestone 2) (Made by Wansti, made for SuperTux) (Will be used for cave levels)
+- [x] Arctic Darkness (Made by AnatolyStev, made for PepperTux) (For cave levels, will not replace The Cave) (Will be used for cave levels too)
+- [x] The Fortress (Milestone 2) (Made by Wansti, made for SuperTux) (Will be used for the castle level)
+- [x] Boss Attack (Made by Wansti, made for SuperTux) (Will be used for the Yeti boss fight)
 
 # Random SuperTux Images that could be used as inspiration
 All of these are made for SuperTux and made by Grumbel unless said otherwise.
