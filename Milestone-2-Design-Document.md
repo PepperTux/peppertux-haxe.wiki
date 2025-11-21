@@ -93,19 +93,22 @@ Ghost Tree will work by being at the end of a level. It creates roots throughout
 TODO: Remake Ghost Tree sprites
 
 # New Music
-- [x] Forest Dance (Made by Wansti, made for SuperTux)
-- [x] Rabbit Holes (Made by Wansti, made for SuperTux)
-- [x] Riding The Wind (Made by Wansti, made for SuperTux)
-- [x] The Great Gigantic Secret (Made by Wansti, made for SuperTux)
-- [x] Ghost Forest 1 (Made by Wansti, made for SuperTux)
-- [x] Ghost Forest 2 (Made by Wansti, made for SuperTux)
-- [x] Dark Forest Keep (Made by Wansti, made for SuperTux)
-- [x] Forest Theme / Forest Prophecy reEducated (Made by Tobias Frei and Wansti, made for ???, but it exists in SuperTux)
+- [x] Forest Dance (Made by Wansti, made for SuperTux) (Will be used for Normal Forest levels)
+- [x] Rabbit Holes (Made by Wansti, made for SuperTux) (Will be used for Normal Forest levels, but usually ones that are either more difficult or makes you use your brain)
+- [x] Riding The Wind (Made by Wansti, made for SuperTux) (Will be used for Normal Forest sky levels)
+- [x] The Great Gigantic Secret (Made by Wansti, made for SuperTux) (Will be used for probably like 2 levels, one of them likely having something to do with an ancient ruins)
+- [x] Ghost Forest 1 (Made by Wansti, made for SuperTux) (Will be used for Ghost Forest levels)
+- [x] Ghost Forest 2 (Made by Wansti, made for SuperTux) (Will be used for Ghost Forest levels)
+- [x] Clavelian March (Made by Treskalle, made for SuperTux) (Will be used for Ghost Forest cave levels)
+- [ ] Ghostly Sky (Not made yet) (Will be used for Ghost Forest sky levels)
+- [x] Dark Forest Keep (Made by Wansti, made for SuperTux) (Will be used for the Forest Castle level)
+- [x] Forest Theme / Forest Prophecy reEducated (Made by Tobias Frei / ToBeFree and Wansti, made for ???, but it exists in SuperTux) (Will be used for the final Forest level)
 
 # New Level Themes
 - Forest (Multiple backgrounds)
 - Forest Cave
 - Treetop
+- Ancient Ruins
 - Wall of Rocks
 - Ghost Forest
 - Ghost Forest Cave
