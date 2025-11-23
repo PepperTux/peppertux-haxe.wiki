@@ -45,7 +45,12 @@ TODO: Remake Mr Rocket images. Once that is done, they need to be put into a spr
 ## Metalblock
 Metalblock works the same way as Iceblock did in extremely old Godot PepperTux (but not the more recent one) versions, by throwing ice (or metal) at Tux.
 
-TODO: Make and add an image here along with the ice (or metal) projectile
+The image is a concept.
+
+TODO: Make actual Metalblock sprite
+
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/133e34d3-6ff7-49ed-a339-f4ed6be645ff" />
+
 
 # Music
 This is the world with the most music.
