@@ -77,6 +77,8 @@ Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3
 * Palm Tree
 * Stone
 * Jungle
+* Flowers
+* Mud
 * Unisolid Jungle
 * Yellow Pipe (Already being added in Milestone 1)
 * Jungle Tree
@@ -88,6 +90,7 @@ Bigfire is a secret boss in the volcano. It's a larger livefire using it's 0.6.3
 * Beach Decorations (including, but not limited to: Palm Trees (coconut + no coconut) and coconuts)
 * Stone
 * Jungle
+* Mud
 * Jungle Decorations (Including, but not limited to: Trees)
 * Volcano
 * Temple
