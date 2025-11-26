@@ -33,7 +33,7 @@ Metal Jumpy is the old SuperTux Jumpy. It's unable to be killed, but it can be f
 ## Old Bomb
 Old Bomb is the old SuperTux Bomb. It works the same as a blue bomb / Mr Bomb, but it takes less time to explode. Art made by Grumbel and made for SuperTux.
 
-<img width="42" height="40" alt="center" src="https://github.com/user-attachments/assets/511ce335-b1eb-42e8-a27b-170c2e8429c8" />
+TODO: Add Old Bomb image here
 
 ## Mr Rocket
 Mr Rocket works the same as a Kamikaze Snowball, but faster. Art made by ??? (I'm guessing either Stephen Groundwater or Wansti, check the first commit that includes the Mr Rocket enemy on the SuperTux repository to see why I think Wansti made it) and made for SuperTux
