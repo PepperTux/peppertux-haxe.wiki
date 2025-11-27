@@ -3,7 +3,7 @@ The goal of Milestone 2 is to add another island to PepperTux, this one being th
 
 # New Actions for Tux
 ## Climbing
-Tux would now be able to climb, same way as he can in SuperTux.
+Tux would now be able to climb, same way as he can in SuperTux. Not sure how I'd add this but I would definitely try to add this.
 
 <img width="53" height="96" alt="ladder-0" src="https://github.com/user-attachments/assets/f19f0919-0394-4752-bff5-71a177c6b43f" />
 
