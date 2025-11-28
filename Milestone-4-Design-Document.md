@@ -58,7 +58,6 @@ This is the world with the most music.
 - [ ] Climbing To The Peak (Will be used as one of the songs before reaching the peak)
 - [ ] Rocks Of Evil (Will be used as one of the songs before reaching the peak)
 - [x] Peak Of The Mountains (Made by Vaesea, made for PepperTux) (Will be used as one of the songs after reaching the peak)
-- [x] Snow Panic (Made by ZetaZero, made for OpenGameArt) (Will be used as one of the songs after reaching the peak (https://opengameart.org/content/snow-panic)
 - [x] Snow 01 (Made by Fantasy Musica / Beau Buckley) (Will be used as one of the songs after reaching the peak)
 - [x] Ice Level / Ice Music (Made by ZhayTee, made for SuperTux) (Will be used for a sky level, with a key placed at the end)
 - [ ] Mountain River (Will be used for a water level, with a key placed at the end)
