@@ -36,11 +36,11 @@ Old Bomb is the old SuperTux Bomb. It works the same as a blue bomb / Mr Bomb, b
 TODO: Add Old Bomb image here
 
 ## Mr Rocket
-Mr Rocket works the same as a Kamikaze Snowball, but faster. Art made by ??? (I'm guessing either Stephen Groundwater or Wansti, check the first commit that includes the Mr Rocket enemy on the SuperTux repository to see why I think Wansti made it) and made for SuperTux
+Mr Rocket works the same as a Kamikaze Snowball, but faster. Original art by either Stephen Groundwater or Wansti, new art by Vaesea. Original art made for SuperTux, new art made for PepperTux.
 
-TODO: Remake Mr Rocket images. Once that is done, they need to be put into a spritesheet using a "Friday Night Funkin Spritesheet and XML generator" tool, because that's how all the spritesheets are made, since this uses the same spritesheet thing as FNF. This game has nothing to do with FNF except from that.
+TODO: Make Mr Rocket spritesheet
 
-<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/840d6a16-280e-4b32-a390-f348ccb4f7e1" />
+<img width="64" height="64" alt="new_mr_rocket" src="https://github.com/user-attachments/assets/4a2152bf-a287-4aec-9530-a4326aa11a3d" />
 
 ## Metalblock
 Metalblock works the same way as Iceblock did in extremely old Godot PepperTux (but not the more recent one) versions, by throwing ice (or metal) at Tux.
