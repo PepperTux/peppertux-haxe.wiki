@@ -4,14 +4,18 @@ This is where it all starts.
 # Levels
 Some levels that are currently in the repository need to be improved to use new features.
 
+That has been done now.
+
 # Objects
 There should be every object from SuperTux Milestone 1 and the ones below.
 
 ## Billboards
 Billboards should be added to tell the player what to do in Welcome To PepperTux.
 
+TODO: How exactly would this be added? Image layer is for backgrounds as it can only contain one image...
+
 ## New Items
-While all items should have a normal, non-block version, there should also be 2 new items, the ice flower and the air flower. The Ice Flower would be for bonus levels and for the future, while the Air Flower would be used in Icy Island, however, it'd have a different effect since I'm not sure how to add something similar to SuperTux's Air Flower.
+The Air Flower should be added, but the Ice Flower should be left until Milestone 2.
 
 ## Unstable Tiles
 Unstable Tiles (Ice) should be added for more interesting gameplay.
@@ -23,13 +27,13 @@ Weak Tiles (Ice) should be added to give more purpose to the fire flower.
 There should be ice tiles, similar to SuperTux but instead of just being ice on top of something, it should be ice in something. Collision with these tiles should make Tux slippery and hard to control.
 
 ## Deep Snow Tiles
-There should be Deep Snow Tiles, similar to what was planned for SuperTux in it's Milestone 2 Design Document. It should slow down the player and cause Tux to sink into the ground, being more of something that's annoying rather than dangerous.
+There should be Deep Snow Tiles, similar to what was planned for SuperTux in it's Milestone 2 Design Document, however, it can't have Tux slowly sinking into it since that's difficult.
 
 ## Flying Platforms
-Flying Platforms (Ice) should be added, posssibly with paths?
+Flying Platforms (Ice) should be added, both vertical and horizontal.
 
-## Icefloes
-These should be added and they should float on water (although they would be able to fly in the air, that wouldn't be used in main levels)
+## Floating Platforms
+These should, and have been added. This part was originally about Icefloes, however, that has been added as Floating Platforms.
 
 ## Cannons / Dispensers
 These should be added for the Kamikaze Snowball enemy.
@@ -46,47 +50,31 @@ Should act exactly like how she does in SuperTux
 ## Smartblock / Mrs Iceblock
 Should act exactly like how she does in SuperTux
 
-## Snowman
-Should act exactly like how he does in SuperTux
-
-## Kamikaze Snowball
-Should act exactly like how it does in SuperTux
-
 ## Blue Mr Bomb
-Should replace Old Mr Bomb in aleady-made Icy Island levels, should act exactly like how it does in SuperTux. Old Bomb will be kept in the game for Milestone 2's Ghost Forest, but should be "deprecated" for now.
+Should replace Old Mr Bomb in aleady-made Icy Island levels, should act exactly like how it does in SuperTux. Old Bomb will be kept in the game for Milestone 4's Snow Mountain.
 
 ## Snow Jumpy
-Should replace Old / Metal Jumpy in already-made Icy Island levels, should act exactly like Metal Jumpy. Metal Jumpy will be kept in the game for Milestone 2's Forest Castle, but should be "deprecated" for now.
-
-## Haywire
-Not exactly sure how this would be added.
+Should replace Old / Metal Jumpy in already-made Icy Island levels, should act exactly like Metal Jumpy. Metal Jumpy will be kept in the game for Milestone 4's Snow Mountain.
 
 ## Crystallo
-Should be added to cave levels in Icy Island including Crystalline Cavern. Maybe also could be added to the planned "Snow Fortress" level?
-
-## Jumping Fish
-Should probably be added in Milestone 2 instead, but could be added for bonus levels.
-
-## Swimming Fish
-Should be added for underwater levels and bonus levels.
+This has been added.
 
 ## Icecrusher / Krush / Krosh
-Should be added for cave levels, including Crystalline Cavern.
+Small Icecrusher has been added, now Big Icecrusher should be added.
 
 ## Ice Flame
 Reskin of Flame.
 
 # Tiles (Needed)
-* Every SuperTux Milestone 1 tile
-* Ice Spikes
-* Normal Spikes
-* Ice Blocks
-* Deep Snow
-* Unisolid Ice
-* Snow Castle
-* Icicle Decorations
-* New Snow Cave
-* Blue Pipe
+* Every SuperTux Milestone 1 tile (Added, except from waterfalls)
+* Ice Spikes (Added)
+* Normal Spikes (Added)
+* Ice Blocks (Added, but not the code for these)
+* Deep Snow (Added)
+* Unisolid Ice (Added)
+* Icicle Decorations (Added)
+* New Snow Cave (Added)
+* Blue Pipe (Added)
 
 # Tiles (Not needed but would still be good to have)
 Basically every tile planned for future versions of this game. It'd be nice because then people can create levels using those tiles.
