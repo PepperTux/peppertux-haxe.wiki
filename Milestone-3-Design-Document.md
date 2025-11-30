@@ -39,6 +39,11 @@ Grab is a simple Snowball replacement. It's a recolored Crab, and as you can tel
 
 TODO: It needs to be remade, it's not good. 
 
+## Walking Coconut
+Walking Coconut is a simple Iceblock replacement.
+
+<img width="48" height="48" alt="walk-0" src="https://github.com/user-attachments/assets/ee05b970-9aa6-4b0e-acca-c5f04e9bc847" />
+
 # Enemies (Jungle)
 ## Green Snake
 Green Snake is a simple Snowball replacement. You can find it in the PepperTux media repository.
