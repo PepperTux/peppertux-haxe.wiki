@@ -7,6 +7,11 @@ Tux would now be able to climb, same way as he can in SuperTux. Not sure how I'd
 
 <img width="53" height="96" alt="ladder-0" src="https://github.com/user-attachments/assets/f19f0919-0394-4752-bff5-71a177c6b43f" />
 
+# New Enemies (Icy Island)
+There should be some more enemies for Icy Island.
+- Snowman
+- Kamikaze Snowball
+
 # New Enemies (Forest)
 There should be enemies for the Forest World in SuperTux, obviously, so that includes:
 - Vicious Ivy
@@ -21,6 +26,8 @@ There should be enemies for the Forest World in SuperTux, obviously, so that inc
 - Stony (Crystallo replacement)
 - Oak (Falls when Tux is near like a stalactite)
 - Forest Stalactite (A stalactite made out of rocks)
+- Jumping Fish
+- Leafshot
 
 # New Enemies (Ghost Forest-Only)
 There should be almost every enemy that was intended for the Ghost Forest or the Halloween Island in SuperTux, so that includes:
