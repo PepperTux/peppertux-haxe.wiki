@@ -40,9 +40,14 @@ Grab is a simple Snowball replacement. It's a recolored Crab, and as you can tel
 TODO: It needs to be remade, it's not good. 
 
 ## Walking Coconut
-Walking Coconut is a simple Iceblock replacement.
+Walking Coconut is a simple Iceblock replacement. Art made by Vaesea and made for PepperTux.
 
 <img width="48" height="48" alt="walk-0" src="https://github.com/user-attachments/assets/ee05b970-9aa6-4b0e-acca-c5f04e9bc847" />
+
+## Fluffy
+Fluffy is a simple Bouncing Snowball replacement. Art made by Grumbel and made for SuperTux.
+
+<img width="53" height="45" alt="image" src="https://github.com/user-attachments/assets/1daebbb3-e406-47e9-9b0b-6a7c7c25578c" />
 
 # Enemies (Jungle)
 ## Green Snake
@@ -55,7 +60,7 @@ Purple Snake is a simple Smartball replacement. It's a purple version of Green S
 Brown Snake is a simple Snowball replacement. It's a brown version of Green Snake. It's faster than Green Snake.
 
 ## Plant
-Plant is a simple Spiky replacement.
+Plant is a simple Spiky replacement. Why did I not repurpose it to be a Snowball replacement? Because most people know it as a Spiky-like enemy.
 
 ## Tumbleweed
 Tumbleweed is a simple Bouncing Snowball replacement. It's faster but jumps less high.
